@@ -8,4 +8,4 @@
 * Need to Triangulate mesh before exporting
 
 # List of known Broken Stages/Models/Anims
-* 
+* Textures 2,3,7,9,13,14 are not previewed.  
