@@ -8,4 +8,4 @@
 * Need to Triangulate mesh before exporting
 
 # List of known Broken Stages/Models/Anims
-* stage/75m/normal/model/stc_chikei_set
+* 
