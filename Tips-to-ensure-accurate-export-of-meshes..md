@@ -1,6 +1,6 @@
 * All Transforms need to be applied to meshes + armature
 
-* Make sure you can correctly preview your materials + textures.
+* Make sure you can correctly preview your materials + textures. (Convert the .NUTEXB to .PNG if u haven't already, more info in the readme)
 
 * All meshes must be triangulated. PRO TIP: If you want to modify an existing mesh, if u added any new vertices/edges/faces, make sure you triangulate before you split the mesh!
 
