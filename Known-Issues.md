@@ -3,7 +3,9 @@
 
 * Transforms need to be applied before exporting
 
-* Objects with Shadeless materials are invisible. (Materials that use an emission to achieve their color rather than the typical COL/NOR/PRM method)
+* Objects with multi layer emissions looks wierd
+
+* Objects with emission only textures looks wierd
 
 * Need to Triangulate mesh before exporting
 
