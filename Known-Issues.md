@@ -1,5 +1,5 @@
 # General
-## Make sure to check the 'Issues' tab as well to see if ur issue is listed there. The rest of this page is gonna be for stuff that a github 'Issue' isn't well suited to track.
+* Make sure to check the 'Issues' tab as well to see if ur issue is listed there. The rest of this page is gonna be for stuff that a github 'Issue' isn't well suited to track.
 
 * Uninstalling is annoying (the readme has more info)
 
