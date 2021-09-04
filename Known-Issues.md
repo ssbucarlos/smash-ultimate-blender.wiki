@@ -5,11 +5,10 @@
 
 * Transforms need to be applied before exporting
 
-* Objects with multi layer emissions looks wierd
-
 * Objects with emission only textures looks wierd
 
 * Need to Triangulate mesh before exporting
 
 # List of known Broken Stages/Models/Anims
-* Textures 2,3,7,9,13,14 are not previewed.  
+* Textures 2,3,7,13 are not previewed.  
+* Texture 9 (Baked Lighting Maps) are approximated. In particular the Alpha channel does not occlude direct lighting
