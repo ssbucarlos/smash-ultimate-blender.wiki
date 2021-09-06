@@ -15,3 +15,5 @@
 * Merging vanilla smash meshes is not recommended
 
 * Merging the vertices of vanilla smash meshes is not recommended
+
+* Some vanilla meshes may import into blender with loose vertices! If you run into an error on export of the vanilla mesh, in edit mode go to Mesh -> Clean Up -> Delete Loose
