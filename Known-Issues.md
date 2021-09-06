@@ -9,6 +9,8 @@
 
 * Need to Triangulate mesh before exporting
 
-# List of known Broken Stages/Models/Anims
+# Known Limitations
 * Textures 2,3,7,13 are not previewed.  
 * Texture 9 (Baked Lighting Maps) are approximated. In particular the Alpha channel does not occlude direct lighting
+
+# List of known Broken Stages/Models/Anims
