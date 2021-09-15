@@ -5,8 +5,6 @@
 
 * Transforms need to be applied before exporting
 
-* Objects with emission only textures looks wierd
-
 * Need to Triangulate mesh before exporting
 
 # Known Limitations
