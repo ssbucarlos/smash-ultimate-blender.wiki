@@ -12,8 +12,8 @@
 
 * Make sure you dont have degenerate / unclean / problematic meshes. (Zero vertex meshes, meshes with missing face, meshes with loose edges, etc)
 
-* Merging vanilla smash meshes is not recommended
+* Merging vanilla smash meshes will cause issues.
 
-* Merging the vertices of vanilla smash meshes is not recommended
+* Merging the vertices of vanilla smash meshes will cause issues.
 
 * Some vanilla meshes may import into blender with loose vertices! If you run into an error on export of the vanilla mesh, in edit mode go to Mesh -> Clean Up -> Delete Loose
