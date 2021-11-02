@@ -39,3 +39,14 @@
 ![](https://i.imgur.com/c6tmRcX.png) 
 * The final re-imported cube with UVs preserved
 ![](https://i.imgur.com/FwNDrWd.png)
+
+## Mod files crash game but can open in Blender/Crossmod/StudioSB without issue.
+* This could be due to 0-weights or more than 4 weights per vertex.
+* Example mesh that crashed the game (thanks devory!)-
+* __![](https://i.imgur.com/2lrGC9r.png)__
+* First Clean Mesh Weights then Limit Total Weights
+* Clean Weights -
+* ![](https://i.imgur.com/sW2BbNT.png)
+* ![](https://i.imgur.com/CiQsor4.png)
+* Limit Totals -
+* ![](https://i.imgur.com/ojuwocp.png)
