@@ -17,3 +17,24 @@
 * Merging the vertices of vanilla smash meshes will cause issues.
 
 * Some vanilla meshes may import into blender with loose vertices! If you run into an error on export of the vanilla mesh, in edit mode go to Mesh -> Clean Up -> Delete Loose
+
+## HOW TO FIX UV EXPORT ISSUES
+* So currently, if one mesh vertex corresponds to multiple UV vertices, the UVs will be broken on export, since only one UV vertex will be exported per mesh vertex!
+* Also make sure that the mesh is triangulated! 
+* Common causes of this issue include merging vertices, or ripping UV faces away from their UV islands.
+* Lets use our good friend the default cube to demonstrate and fix the issue.
+* First image shows the 'one mesh vertex to multiple UV vertices' issue, along with the 'not triangulated issue'. The second image shows the export results.
+* ![Default Cube with the 'One mesh vertex to many UV vertices' issue](https://i.imgur.com/TJ2Euef.png)
+* ![Exported & Reimported](https://i.imgur.com/XFx4B0x.png)
+* First, Triangulate the mesh. Make sure all faces are selected before you triangulate.
+* ![](https://i.imgur.com/Or8GB44.png)
+* Then, mark seams from islands. Make sure all the UV vertices are selected before u do this.
+* ![](https://i.imgur.com/GTugaFc.png)
+* Then, select all the seam edges on the mesh. You should see some red edges on the mesh now, these are the marked 'Seams'. To easily select them all, first select one 'Seam' edge, and then 'Select Similar -> Seam'
+* ![](https://i.imgur.com/TTCi784.png)
+* Then, go to 'Mesh -> Split -> Faces by Edges'.
+* ![](https://i.imgur.com/azXs4a2.png)
+* If done properly the vertex count will increase. It should now match the number of UV vertices. In this picture, the vertex that before corresponded to 3 UV vertices now only corresponds to 1.
+![](https://i.imgur.com/c6tmRcX.png) 
+* The final re-imported cube with UVs preserved
+![](https://i.imgur.com/FwNDrWd.png)
