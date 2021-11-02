@@ -1,3 +1,4 @@
+## GENERAL
 * All Transforms need to be applied to meshes + armature
 
 * Make sure you can correctly preview your materials + textures. (Convert the .NUTEXB to .PNG if u haven't already, more info in the readme)
