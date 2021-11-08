@@ -44,7 +44,7 @@
 #### List of Potential Reasons
 1. Not all VIS meshes replaced. (Known issue for replacing richter's whip, needs all vis meshes replaced)
 2. Pikachu - Not all meshes replaced, meshes incorrect order (unfixable currently, use studioSB to fix), applied a 'RENORMAL' material to custom mesh.
-3. 0-wieght vertex groups.
+3. 0-weight vertex groups.
 * Example mesh with 0-weights that crashed the game (thanks devory!)-
 * __![](https://i.imgur.com/2lrGC9r.png)__
 * First Clean Mesh Weights then Limit Total Weights
