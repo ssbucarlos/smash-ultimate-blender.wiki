@@ -19,6 +19,7 @@
 
 * Some vanilla meshes may import into blender with loose vertices! If you run into an error on export of the vanilla mesh, in edit mode go to Mesh -> Clean Up -> Delete Loose
 
+* PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if its using a RENORMAL material, and switch to the version of the material with RENORMAL in the name.
 ## HOW TO FIX UV EXPORT ISSUES
 * So currently, if one mesh vertex corresponds to multiple UV vertices, the UVs will be broken on export, since only one UV vertex will be exported per mesh vertex!
 * Also make sure that the mesh is triangulated! 
@@ -43,7 +44,7 @@
 ## Mod files crash game but can open in Blender/Crossmod/StudioSB without issue.
 #### List of Potential Reasons
 1. Not all VIS meshes replaced. (Known issue for replacing richter's whip, needs all vis meshes replaced)
-2. Pikachu - Not all meshes replaced, meshes incorrect order (unfixable currently, use studioSB to fix), applied a 'RENORMAL' material to custom mesh.
+2. Pikachu - Not all meshes replaced, meshes incorrect order (unfixable currently, use studioSB to fix), applied a 'RENORMAL' material to custom mesh. 
 3. 0-weight vertex groups.
 * Example mesh with 0-weights that crashed the game (thanks devory!)-
 * __![](https://i.imgur.com/2lrGC9r.png)__
