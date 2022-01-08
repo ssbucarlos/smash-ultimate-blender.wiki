@@ -1,46 +1,6 @@
 # General
 * Smash has a 512 bone limit! Exceeding this limit will cause the game to crash
-`'''
-Adapted from https://blender.stackexchange.com/a/226914/132453
-'''
-import bpy
 
-def transfer_weights(source, target, obj):
-    source_group = obj.vertex_groups.get(source.name)
-    if source_group is None:
-        return
-    source_i = source_group.index
-    target_group = obj.vertex_groups.get(target.name)
-    if target_group is None:
-        target_group = obj.vertex_groups.new(name=target.name)
-        
-    for v in obj.data.vertices:
-        for g in v.groups:
-            if g.group == source_i:
-                target_group.add((v.index,), g.weight, 'ADD')
-    obj.vertex_groups.remove(source_group)
-    
-
-def remove_bone(source, target):
-    for o in bpy.data.objects:
-        transfer_weights(source, target, o)
-    edit_bone = bpy.context.object.data.edit_bones.get(source.name)
-    bpy.context.object.data.edit_bones.remove(edit_bone)
-
-
-def find_parent_not_in_collection(bone, collection):
-    if bone.parent in collection:
-        return find_parent_not_in_collection(bone.parent, collection)
-    else:
-        return bone.parent
-
-def main():
-    selected_bones = [bone for bone in bpy.context.object.data.edit_bones if bone.select is True]
-    for selected_bone in selected_bones:
-        target = find_parent_not_in_collection(selected_bone, selected_bones)
-        remove_bone(selected_bone, target)
-        
-main()`
 * Please make sure to preview the exo skel animation in blender first! Some issues such as floating chars, weapons not aligning, etc. can all be previewed in blender before exporting to smash. Sometimes, the issues may be just a natural consequence of copying the rotations from the smash skeleton onto the custom skeleton.
 * Also, please make sure you go through the general mesh issue trouble shooting (Removing Zero-Weights, mesh cleanup, normalizing weights, etc...).
 * Also, please keep in mind that Helper bones only copy rotation from bones, as such using exo skeleton on bones that are supposed to translate (such as robins tome) will cause the exo bone to just rotate in place and not behave as one might have expected.
