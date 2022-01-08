@@ -1,5 +1,5 @@
 # General
-* Smash has a 512 bone limit! Exceeding this limit will cause the game to crash
+* Smash has a 512 bone limit! Exceeding this limit will cause the game to crash. (A script is included at the bottom to make removing bones easier.)
 
 * Please make sure to preview the exo skel animation in blender first! Some issues such as floating chars, weapons not aligning, etc. can all be previewed in blender before exporting to smash. Sometimes, the issues may be just a natural consequence of copying the rotations from the smash skeleton onto the custom skeleton.
 * Also, please make sure you go through the general mesh issue trouble shooting (Removing Zero-Weights, mesh cleanup, normalizing weights, etc...).
@@ -11,3 +11,51 @@
 # Foot / Arm randomly spazzes out in certain animations
 * To fix this, need to manually edit the .nuhlpb with ssbh_lib_json and change the 'unk_type' of the problematic bone from '1' to '2'.
 * * Current guess is that this changes the 'solver' being used 
+
+# Bone Removal Script
+
+***
+```
+'''
+Adapted from https://blender.stackexchange.com/a/226914/132453
+'''
+import bpy
+
+def transfer_weights(source, target, obj):
+    source_group = obj.vertex_groups.get(source.name)
+    if source_group is None:
+        return
+    source_i = source_group.index
+    target_group = obj.vertex_groups.get(target.name)
+    if target_group is None:
+        target_group = obj.vertex_groups.new(name=target.name)
+        
+    for v in obj.data.vertices:
+        for g in v.groups:
+            if g.group == source_i:
+                target_group.add((v.index,), g.weight, 'ADD')
+    obj.vertex_groups.remove(source_group)
+    
+
+def remove_bone(source, target):
+    for o in bpy.data.objects:
+        transfer_weights(source, target, o)
+    edit_bone = bpy.context.object.data.edit_bones.get(source.name)
+    bpy.context.object.data.edit_bones.remove(edit_bone)
+
+
+def find_parent_not_in_collection(bone, collection):
+    if bone.parent in collection:
+        return find_parent_not_in_collection(bone.parent, collection)
+    else:
+        return bone.parent
+
+def main():
+    selected_bones = [bone for bone in bpy.context.object.data.edit_bones if bone.select is True]
+    for selected_bone in selected_bones:
+        target = find_parent_not_in_collection(selected_bone, selected_bones)
+        remove_bone(selected_bone, target)
+        
+main()
+```
+***
