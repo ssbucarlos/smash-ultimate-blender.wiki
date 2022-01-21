@@ -9,7 +9,7 @@
 ## Exo Skeleton Guide
 ### 'Magic Exoskeleton Tutorial' by Cybertron 
 * [https://www.youtube.com/watch?v=I7YkWG3KraE](https://www.youtube.com/watch?v=I7YkWG3KraE)
-
+* Features bonus steps for imported MMD models
 
 ***
 ## Animation Guide
