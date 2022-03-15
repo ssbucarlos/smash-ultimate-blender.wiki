@@ -1,3 +1,5 @@
+**These steps are no longer required as of 3/15/2022**
+
 * Due to the way this plugin sets up shaders to accurately preview as many material parameters as possible, it has to use the 'Shader To RGB' node which makes it incompatible for cycles rendering. The following steps need to be taken to render with cycles.
 
 1. Press 'Tab' on the Shader Node Group in the Shader Editor to enter the node group.
