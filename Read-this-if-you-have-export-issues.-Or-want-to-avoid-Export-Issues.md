@@ -56,4 +56,4 @@
 * ![](https://i.imgur.com/ojuwocp.png)
 4. The Vanilla model does not have a `.numshexb`, in which case make sure u don't export and include that with ur files.
 * Examples includes
-1. Wolf Blaster
+* Wolf Blaster
