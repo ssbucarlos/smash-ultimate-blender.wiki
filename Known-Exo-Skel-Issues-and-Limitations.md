@@ -1,5 +1,5 @@
 # General
-* Smash has a 512 bone limit! Exceeding this limit will cause the game to crash. (A script is included at the bottom to make removing bones easier.)
+* Smash has a 511 bone limit! Exceeding this limit will cause the game to crash. (A script is included at the bottom to make removing bones easier.)
 
 * Please make sure to preview the exo skel animation in blender first! Some issues such as floating chars, weapons not aligning, etc. can all be previewed in blender before exporting to smash. Sometimes, the issues may be just a natural consequence of copying the rotations from the smash skeleton onto the custom skeleton.
 * Also, please make sure you go through the general mesh issue trouble shooting (Removing Zero-Weights, mesh cleanup, normalizing weights, etc...).
