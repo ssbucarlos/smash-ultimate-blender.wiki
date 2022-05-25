@@ -1,4 +1,3 @@
-# Tutorials
 This will be a page containing tutorials for usage of this plugin, let me know if you make one so that I can add yours to the list!
 
 ***
