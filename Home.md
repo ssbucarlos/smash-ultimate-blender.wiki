@@ -1,5 +1,5 @@
 # Smash Ultimate Blender
-A collection of helpful info to keep in mind when creating models and animations or how to use this tool 
+Welcome to the Smash Ultimate Blender wiki! This page gives a brief overview of the main UI elements and features. For more in depth topics and troubleshooting guides, see the other pages.
 
 ## Model Importer
 ### Importing Models
