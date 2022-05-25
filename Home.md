@@ -1,4 +1,3 @@
-# Smash Ultimate Blender
 Welcome to the Smash Ultimate Blender wiki! This page gives a brief overview of the main UI elements and features. For more in depth topics and troubleshooting guides, see the other pages.
 
 ## Model Importer
