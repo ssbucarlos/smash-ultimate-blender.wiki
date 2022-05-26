@@ -9,7 +9,7 @@ Click "Armature" and select an armature to export. The exporter will try and gen
 
 It's recommended to click "Select Vanilla Nusktb" and select the in game model.nusktb file being replaced. This ensures the bone order matches up with the existing model and doesn't cause any animation issues. For example, a mod designed to go over Captain Falcon's c03 costume would select "fighter/captain/model/body/c03/model.nusktb" as the reference nusktb. 
 
-After selecting the armature and optionally choosing a reference nusktb file, export the files by clicking "Export Model Files to a Folder". This brings up a folder selector for where to export the files. If the folder selector has a file name filled like "untitled.blend", delete it to make sure the exported file names are correct. 
+After selecting the armature and optionally choosing a reference nusktb file, export the files by clicking "Export Model Files to a Folder". This brings up a folder selector for where to export the files.
 
 The exporter has a number of different options. This can usually just be left at their defaults. If a file is failing to export, disabling it in the export settings can usually allow exporting the other files to succeed.
 
