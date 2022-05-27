@@ -11,7 +11,16 @@ It's recommended to click "Select Vanilla Nusktb" and select the in game model.n
 
 After selecting the armature and optionally choosing a reference nusktb file, export the files by clicking "Export Model Files to a Folder". This brings up a folder selector for where to export the files.
 
-The exporter has a number of different options. This can usually just be left at their defaults. If a file is failing to export, disabling it in the export settings can usually allow exporting the other files to succeed.
+The exporter has a number of different options. This can usually just be left at their defaults. If a file is failing to export, disabling it in the export settings can usually allow exporting the other files to succeed. It's recommended to disable exporting any files that don't need to be modified since Blender won't perfectly preserve all the data on export. For example, don't export the .NUSKTB if only the geometry is changed.
+
+| File | Description | 
+| --- | --- |
+| .NUMDLB | Assigns materials to meshes. |
+| .NUMSHB | The geometry and vertex weights. |
+| .NUMSHEXB | Additional mesh data for bounding spheres and rendering flags. Leaving this checked may override important flags and cause rendering issues in game. This is mostly an issue for stage models |
+| .NUSKTB | The model's skeleton. Uncheck this option for imports that don't need to edit any bones. This avoids animation issues in game |
+| .NUMATB | The model's materials. |
+| .NUHLPB | The helper bone constraints. This is required for the Exo Skel method. Uncheck this option for imports that don't need to edit any bones. |
 
 ## Material Reimporter
 
