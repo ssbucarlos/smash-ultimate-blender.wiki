@@ -26,3 +26,9 @@ The exporter has a number of different options. This can usually just be left at
 
 ## Magic Exo Skel Maker
 The exo skeleton technique combines a custom skeleton with an existing Smash skeleton using helper bones. For a mostly up to date tutorial, see https://gamebanana.com/tuts/14706
+
+Select the armature from in game for the "Smash Armature" and the model import's armature for "Other Armature". Click "Rename Other Bones" to apply the prefix to each of the bone names for "Other Armature". Renaming the bones is important to avoid bone name collisions in the combined armature. Click "Make Bone Pairing List" to start matching up bones.
+
+The bone pairing list shows the other bone on the left and the Smash bone on the right. Each bone with a Smash bone name selected in the pairing list will have a copy rotation constraint applied in the model.nuhlpb on export. Only pair as many bones as needed for the animations to look correct. Pairing too many bones will risk exceeding the limit of 511 bones for a skeleton in game.
+
+After pairing, click "Make New Combined Skeleton" to create an armature containing the bones from both armatures and the constraints generated from the bone pairing list. For exporting, make sure to pair the meshes to the new combined armature and select the combined armature in the exporting section.
