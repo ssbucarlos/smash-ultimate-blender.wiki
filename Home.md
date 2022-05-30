@@ -7,7 +7,7 @@ Make sure the "Ultimate" tab is open in the viewport. Under the "Model Importer"
 ## Model Exporter
 Click "Armature" and select an armature to export. The exporter will try and generate the model files from this armature and any meshes parented to it. Any objects not parented to the armature will be ignored.
 
-For adding bones to an existing skeleton, click "Select Vanilla Nusktb" and select the original model.nusktb file. For example, a mod designed to go over Captain Falcon's c03 costume would select "fighter/captain/model/body/c03/model.nusktb" as the reference nusktb. This preserves the order of the bones in the original skeleton to avoid animation issues in game.
+For adding bones to an existing skeleton, click "Select Vanilla Nusktb" and select the original model.nusktb file. For example, a mod designed to go over Captain Falcon's c03 costume would select "model.nusktb" from the "fighter/captain/c03" folder as the reference nusktb. This preserves the order of the bones in the original skeleton to avoid animation issues in game.
 
 After selecting the armature and optionally choosing a reference nusktb file, export the files by clicking "Export Model Files to a Folder". This brings up a folder selector for where to export the files.
 
