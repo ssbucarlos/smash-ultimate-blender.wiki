@@ -6,4 +6,4 @@
 
 * Swing bones (aka physics or dyna or jiggle bones) are similar, tho vanilla animations do sometimes contain swing bone data. swingblend.prc is used to control when an animation should use the 'baked' swing bone positions rather than the dynamically calculated positions. This is used for to get an intentional, cinematic look such as sephiroth swinging his hair in the victory animation, or for characters with skirts where relying on physics to avoid clipping during animations is not feasible.
 
-* For keyframing visibilty, sometimes the game controls visibility via scripts, so sometimes ur animations that contain visibility data wont actually work in game. If thats the case, look into making script changes to achieve the effect you desire.
+* For keyframing visibility, sometimes the game controls visibility via scripts, so sometimes ur animations that contain visibility data wont actually work in game. If thats the case, look into making script changes to achieve the effect you desire.
