@@ -31,4 +31,8 @@ Select the armature from in game for the "Smash Armature" and the model import's
 
 The bone pairing list shows the other bone on the left and the Smash bone on the right. Each bone with a Smash bone name selected in the pairing list will have a copy rotation constraint applied in the model.nuhlpb on export. Only pair as many bones as needed for the animations to look correct. Pairing too many bones will risk exceeding the limit of 511 bones for a skeleton in game.
 
+Clicking "Auto Populate Bone List" will automatically pair all bones based on the prefix while preserving existing pairings. This can save time when the Smash armature and other armature have the same bone names. Unneeded pairings should be removed to improve performance and avoid hitting the bone limit of 511.
+
+Clicking "Update Bone Pairing List" will add entries for any new bones added to the other armature after building the bone list. The "Rebuild Bone List" option is similar but clears all the existing pairings.
+
 After pairing, click "Make New Combined Skeleton" to create an armature containing the bones from both armatures and the constraints generated from the bone pairing list. For exporting, make sure to pair the meshes to the new combined armature and select the combined armature in the exporting section.
