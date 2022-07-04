@@ -11,7 +11,7 @@ For adding bones to an existing skeleton, click "Select Vanilla Nusktb" and sele
 
 After selecting the armature and optionally choosing a reference nusktb file, export the files by clicking "Export Model Files to a Folder". This brings up a folder selector for where to export the files.
 
-The exporter has a number of different options. These options can usually be left at their default values. If a file is failing to export, disabling it in the export settings can usually allow exporting the other files to succeed. It's recommended to disable exporting any files that don't need to be modified since Blender won't perfectly preserve all the data on export. **For example, don't export the .NUSKTB if the skeleton is unchanged to avoid animation issues in game.**
+The exporter has a number of different options. These options can usually be left at their default values. If a file is failing to export, disabling it in the export settings can usually allow exporting the other files to succeed. It's recommended to disable exporting any files that don't need to be modified since Blender won't perfectly preserve all the data on export. For example, don't export the .NUSKTB if the skeleton is unchanged to avoid animation issues in game.
 
 | File | Description | 
 | --- | --- |
@@ -25,7 +25,7 @@ The exporter has a number of different options. These options can usually be lef
 ### Exporting Errors
 Smash Ultimate Blender validates all enabled file types before exporting. Warnings or errors appear as messages in the info log. Clicking on the error will open the log and display the most recent errors. Files that are disabled in the export settings won't be validated.
 
-Warnings use a yellow hazard icon and indicate something wrong with the model will be automatically fixed on export like non triangulated faces or should be fixed in another application like improperly configured materials. **The addon will store export a file even if it has warnings.** 
+Warnings use a yellow hazard icon and indicate something wrong with the model will be automatically fixed on export like non triangulated faces or should be fixed in another application like improperly configured materials. The addon will still export a file even if it has warnings.
 
 Errors use a red hazard icon and are serious problems with the model that prevent a file from being exported. These issues must be fixed within Blender before exporting can succeed. Examples include having more than 4 weights per vertex or a skeleton with too many bones. If a file generates errors on export but isn't needed, disable that file in the export settings.
 
