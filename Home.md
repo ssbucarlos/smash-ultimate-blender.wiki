@@ -7,7 +7,15 @@ Make sure the "Ultimate" tab is open in the viewport. Under the "Model Importer"
 ## Model Exporter
 Click "Armature" and select an armature to export. The exporter will try and generate the model files from this armature and any meshes parented to it. Any objects not parented to the armature will be ignored.
 
-For adding bones to an existing skeleton, click "Select Vanilla Nusktb" and select the original model.nusktb file. For example, a mod designed to go over Captain Falcon's c03 costume would select "model.nusktb" from the "fighter/captain/c03" folder as the reference nusktb. This preserves the order of the bones in the original skeleton to avoid animation issues in game.
+For adding bones to an existing skeleton, click "Select Vanilla Nusktb" and select the original model.nusktb file. For example, a mod designed to go over Captain Falcon's c03 costume would select "model.nusktb" from the "fighter/captain/c03" folder as the reference nusktb. This preserves the order of the bones in the original skeleton to avoid animation issues in game. 
+
+| Bone Linkage | Description |
+| --- | --- |
+| Order & Values | Preserve the order and transforms of bones in the vanilla .NUSKTB. Use this option if only new bones are added. |
+| Order Only | Preserves the order of bones in the vanilla .NUSKTB but uses the transforms from the armature. Use this option for skeletons with modified positions or scaling. |
+| No Link | Recreates the .NUSKTB file using the data in the Blender armature. This is not recommended since the ordering of bones in the .NUSKTB matters for animations in game. |
+
+If no changes were made to the armature in Blender, don't export the .NUSKTB or avoid including the exported .NUSKTB in the modded files. This avoids potential animation issues and reduces the likelihood of encountering desyncs online.
 
 After selecting the armature and optionally choosing a reference nusktb file, export the files by clicking "Export Model Files to a Folder". This brings up a folder selector for where to export the files.
 
