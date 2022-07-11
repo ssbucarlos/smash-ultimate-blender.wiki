@@ -11,7 +11,7 @@ For adding bones to an existing skeleton, click "Select Vanilla Nusktb" and sele
 
 | Bone Linkage | Description |
 | --- | --- |
-| Order & Values | Preserve the order and transforms of bones in the vanilla .NUSKTB. Use this option if only new bones are added. |
+| Order & Values | Preserve the order and transforms of bones in the vanilla .NUSKTB. Use this option if only new bones are added such as for EXO Skel mods. |
 | Order Only | Preserves the order of bones in the vanilla .NUSKTB but uses the transforms from the armature. Use this option for skeletons with modified positions or scaling. |
 | No Link | Recreates the .NUSKTB file using the data in the Blender armature. This is not recommended since the ordering of bones in the .NUSKTB matters for animations in game. |
 
