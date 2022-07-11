@@ -37,7 +37,7 @@ Warnings use a yellow hazard icon and indicate something wrong with the model wi
 
 Errors use a red hazard icon and are serious problems with the model that prevent a file from being exported. These issues must be fixed within Blender before exporting can succeed. Examples include having more than 4 weights per vertex or a skeleton with too many bones. If a file generates errors on export but isn't needed, disable that file in the export settings.
 
-## Material Reimporter
+## Material Reimporter - WIP
 
 ## Magic Exo Skel Maker
 The exo skeleton technique combines a custom skeleton with an existing Smash skeleton using helper bones. For a mostly up to date tutorial, see https://gamebanana.com/tuts/14706
