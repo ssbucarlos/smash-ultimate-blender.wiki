@@ -2,7 +2,7 @@
 * Smash has a 511 bone limit! Exceeding this limit will cause the game to crash. (A script is included at the bottom to make removing bones easier.)
 
 * Please make sure to preview the exo skel animation in Blender first! Some issues such as floating chars, weapons not aligning, etc. can all be previewed in Blender before exporting to smash. Sometimes, the issues may be just a natural consequence of copying the rotations from the smash skeleton onto the custom skeleton.
-* Blender won't always accurately preview what animations with helper bones will look like. [SSBH Editor](https://github.com/ScanMountGoat/ssbh_editor) can also be used to preview the exo skel animations after exporting from Blender but before testing in game. SSBH Editor has more accurate rendering of helper bones than Blender but is still a WIP.
+* Blender won't always accurately preview what animations with helper bones will look like. [SSBH Editor](https://github.com/ScanMountGoat/ssbh_editor) has more accurate rendering of helper bones than Blender but is still a WIP.
 * Also, please make sure you go through the general mesh issue trouble shooting (Removing Zero-Weights, mesh cleanup, normalizing weights, etc...).
 * Also, please keep in mind that Helper bones only copy rotation from bones, as such using exo skeleton on bones that are supposed to translate (such as robins tome) will cause the exo bone to just rotate in place and not behave as one might have expected.
 
