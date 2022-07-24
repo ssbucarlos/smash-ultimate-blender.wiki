@@ -20,11 +20,9 @@
 * PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if it's using a RENORMAL material, and switch to a version of the material without RENORMAL in the name.
 
 ## UV Export (more than one UV coord per vertex)
-**The steps below are no longer required as of 6/4/2022. Make sure you're using the latest version if you have issues.**
-
 Smash Ultimate and Blender use different methods to store the vertex data. The exporter splits the appropriate edges automatically on a temporary mesh to account for this. 
 
-* So currently, if one mesh vertex corresponds to multiple UV vertices, the UVs will be broken on export, since only one UV vertex will be exported per mesh vertex!
+**The steps below are no longer required as of 6/4/2022. Make sure you're using the latest version if you have issues.**
 * Also make sure that the mesh is triangulated! 
 * Common causes of this issue include merging vertices, or ripping UV faces away from their UV islands.
 * Lets use our good friend the default cube to demonstrate and fix the issue.
