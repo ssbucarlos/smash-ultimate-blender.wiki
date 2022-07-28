@@ -20,15 +20,13 @@
 * PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if it's using a RENORMAL material, and switch to a version of the material without RENORMAL in the name.
 
 ## UV Export (more than one UV coord per vertex)
-Smash Ultimate and Blender use different methods to store the vertex data. The exporter splits the appropriate edges automatically on a temporary mesh to account for this. 
+Smash Ultimate and Blender use different methods to store the vertex data. The exporter splits the appropriate edges automatically on a temporary mesh to account for this. Normals are transferred from the mesh before splitting to a temporary mesh on export to preserve smooth shading.
 
 **The steps below are no longer required as of 6/4/2022. Make sure you're using the latest version if you have issues.**
-* Also make sure that the mesh is triangulated! 
 * Common causes of this issue include merging vertices, or ripping UV faces away from their UV islands.
-* Lets use our good friend the default cube to demonstrate and fix the issue.
-* First image shows the 'one mesh vertex to multiple UV vertices' issue, along with the 'not triangulated issue'. The second image shows the export results.
+* Let's use our good friend the default cube to demonstrate and fix the issue.
+* First image shows the 'one mesh vertex to multiple UV vertices' issue.
 * ![Default Cube with the 'One mesh vertex to many UV vertices' issue](https://i.imgur.com/TJ2Euef.png)
-* ![Exported & Reimported](https://i.imgur.com/XFx4B0x.png)
 * First, Triangulate the mesh. Make sure all faces are selected before you triangulate.
 * ![](https://i.imgur.com/Or8GB44.png)
 * Then, mark seams from islands. Make sure all the UV vertices are selected before you do this.
