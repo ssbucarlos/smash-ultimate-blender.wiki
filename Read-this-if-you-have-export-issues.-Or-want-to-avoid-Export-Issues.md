@@ -20,9 +20,12 @@
 * PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if it's using a RENORMAL material, and switch to a version of the material without RENORMAL in the name.
 
 ## UV Export (more than one UV coord per vertex)
-Smash Ultimate and Blender use different methods to store the vertex data. The exporter splits the appropriate edges automatically on a temporary mesh to account for this. Normals are transferred from the mesh before splitting to a temporary mesh on export to preserve smooth shading.
+Blender stores UV maps per edge loop rather than per vertex like Smash Ultimate. The exporter handles this automatically on export by splitting the appropriate edges on a temporary mesh and transferring normals from the original mesh. This preserves smooth shading on the split edges.
 
 **The steps below are no longer required as of 6/4/2022. Make sure you're using the latest version if you have issues.**
+<details>
+  <summary>Manually Splitting UV Seams</summary>
+
 * Common causes of this issue include merging vertices, or ripping UV faces away from their UV islands.
 * Let's use our good friend the default cube to demonstrate and fix the issue.
 * First image shows the 'one mesh vertex to multiple UV vertices' issue.
@@ -39,6 +42,7 @@ Smash Ultimate and Blender use different methods to store the vertex data. The e
 ![](https://i.imgur.com/c6tmRcX.png) 
 * The final re-imported cube with UVs preserved
 ![](https://i.imgur.com/FwNDrWd.png)
+</details>
 
 ## Mod files crash game but can open in Blender/SSBH Editor/StudioSB without issue.
 #### List of Potential Reasons
