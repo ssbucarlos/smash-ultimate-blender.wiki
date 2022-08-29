@@ -20,9 +20,9 @@
 * PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if it's using a RENORMAL material, and switch to a version of the material without RENORMAL in the name.
 
 ## UV Export (more than one UV coord per vertex)
-Blender stores UV maps per edge loop rather than per vertex like Smash Ultimate. The exporter handles this automatically on export by splitting the appropriate edges on a temporary mesh and transferring normals from the original mesh. This preserves smooth shading on the split edges.
+Blender stores UV maps per edge loop rather than per vertex like Smash Ultimate. The exporter handles this automatically on export by splitting the appropriate edges on a temporary mesh and transferring normals from the original mesh. This preserves smooth shading on the split edges. 
 
-**The steps below are no longer required as of 6/4/2022. Make sure you're using the latest version if you have issues.**
+**The steps below are no longer required as of 6/4/2022. Make sure you're using the latest version if you have issues. Even if you follow the steps below, the exporter may still need to split some edges on export because UVs can be duplicated for reasons other than UV seams.**
 <details>
   <summary>Manually Splitting UV Seams</summary>
 
