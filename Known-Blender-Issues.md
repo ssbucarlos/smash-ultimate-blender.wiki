@@ -2,7 +2,7 @@
 * Make sure to check the 'Issues' tab as well to see if your issue is listed there. The rest of this page is gonna be for stuff that a github 'Issue' isn't well suited to track.
 * Uninstalling is annoying (the readme has more info)
 * Transforms need to be applied before exporting
-* Some vanilla meshes import correctly. Try doing a mesh cleanup in blender if unable to import->export a vanilla mesh.
+* Some vanilla meshes import incorrectly. Try doing a mesh cleanup in blender if unable to import->export a vanilla mesh.
 
 # Known Limitations
 * Textures 2,3,7,13 are not previewed.  
