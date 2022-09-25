@@ -52,3 +52,13 @@ Clicking "Auto Populate Bone List" will automatically pair all bones based on th
 Clicking "Update Bone Pairing List" will add entries for any new bones added to the other armature after building the bone list. The "Rebuild Bone List" option is similar but clears all the existing pairings.
 
 After pairing, click "Make New Combined Skeleton" to create an armature containing the bones from both armatures and the constraints generated from the bone pairing list. For exporting, make sure to pair the meshes to the new combined armature and select the combined armature in the exporting section.
+
+## Animations
+* NOTE: Imported Animations only work properly on models also imported with this plugin!
+* In object mode, use the 'Ultimate' > 'Animation Importer' panel to import the `.nuanmb`
+* The Visibility and Material data for the Animation will be stored in the Armature's data properties panel.
+* ![image](https://user-images.githubusercontent.com/77519735/192162926-de97844e-6c28-4b41-9820-12f032f8fe8e.png)
+* You can remove or refresh the visibility drivers on the meshes with this context menu
+* ![image](https://user-images.githubusercontent.com/77519735/192162978-33393058-ff72-4e9b-ae9a-93be90a8afa8.png)
+* After you are finished with your edits you can export to a `.nuanmb` via the 'Animation Exporter' panel. 
+
