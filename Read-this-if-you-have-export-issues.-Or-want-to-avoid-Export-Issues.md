@@ -19,6 +19,8 @@
 
 * PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if it's using a RENORMAL material, and switch to a version of the material without RENORMAL in the name.
 
+* UV's Outside of Range 0-1 cause export issues - Until fixed, in the meantime bring the uvs in-bounds.
+
 ## UV Export (more than one UV coord per vertex)
 Blender stores UV maps per edge loop rather than per vertex like Smash Ultimate. The exporter handles this automatically on export by splitting the appropriate edges on a temporary mesh and transferring normals from the original mesh. This preserves smooth shading on the split edges. 
 
@@ -47,7 +49,7 @@ Blender stores UV maps per edge loop rather than per vertex like Smash Ultimate.
 ## Mod files crash game but can open in Blender/SSBH Editor/StudioSB without issue.
 #### List of Potential Reasons
 1. Not all VIS meshes replaced. (Known issue for replacing richter's whip, needs all vis meshes replaced)
-2. Pikachu - Not all meshes replaced, meshes incorrect order (unfixable currently, use StudioSB to fix), applied a 'RENORMAL' material to custom mesh. 
+2. Pikachu - Not all meshes replaced, meshes incorrect order (unfixable currently, use SSBH Editor to fix), applied a 'RENORMAL' material to custom mesh. 
 3. 0-weight vertex groups.
 * Example mesh with 0-weights that crashed the game (thanks devory!)-
 * __![](https://i.imgur.com/2lrGC9r.png)__
