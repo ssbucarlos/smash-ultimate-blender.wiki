@@ -40,7 +40,7 @@ Blender stores UV maps per edge loop rather than per vertex like Smash Ultimate.
 ![](https://i.imgur.com/FwNDrWd.png)
 </details>
 
-## Mod files crash game but can open in Blender/SSBH Editor/StudioSB without issue.
+## Mod files crash game but can open in Blender or SSBH Editor without issue.
 #### List of Potential Reasons
 1. Not all VIS meshes replaced. (Known issue for replacing richter's whip, needs all vis meshes replaced)
 2. Pikachu - Not all meshes replaced, meshes incorrect order (unfixable currently, use SSBH Editor to fix), applied a 'RENORMAL' material to custom mesh. 
