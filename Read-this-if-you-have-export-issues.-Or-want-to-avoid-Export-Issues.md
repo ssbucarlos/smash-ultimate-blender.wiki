@@ -13,8 +13,6 @@
 
 * Merging vanilla smash meshes will cause issues.
 
-* Merging the vertices of vanilla smash meshes will cause issues.
-
 * Some vanilla meshes may import into blender with loose vertices! If you run into an error on export of the vanilla mesh, in edit mode go to Mesh -> Clean Up -> Delete Loose
 
 * PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if it's using a RENORMAL material, and switch to a version of the material without RENORMAL in the name.
