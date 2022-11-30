@@ -11,13 +11,9 @@
 
 * Make sure you don't have degenerate / unclean / problematic meshes. (Zero vertex meshes, meshes with missing face, meshes with loose edges, etc)
 
-* Merging vanilla smash meshes will cause issues.
-
 * Some vanilla meshes may import into blender with loose vertices! If you run into an error on export of the vanilla mesh, in edit mode go to Mesh -> Clean Up -> Delete Loose
 
 * PIKACHU - Aside from the many potential crash reasons, if the meshes normals break randomly for no apparent reason, try to see if it's using a RENORMAL material, and switch to a version of the material without RENORMAL in the name.
-
-* UV's Outside of Range 0-1 cause export issues - Until fixed, in the meantime bring the uvs in-bounds.
 
 ## UV Export (more than one UV coord per vertex)
 Blender stores UV maps per edge loop rather than per vertex like Smash Ultimate. The exporter handles this automatically on export by splitting the appropriate edges on a temporary mesh and transferring normals from the original mesh. This preserves smooth shading on the split edges. 
