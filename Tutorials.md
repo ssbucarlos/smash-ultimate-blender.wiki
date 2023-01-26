@@ -7,13 +7,17 @@ This will be a page containing tutorials for usage of this plugin. Let me know i
 ***
 
 ## Exo Skeleton Guide
-### 'Magic Exoskeleton Tutorial' by Cybertron 
+### "Magic Exoskeleton Tutorial" by Cybertron 
 * https://gamebanana.com/tuts/14706
 * Text and video tutorials for the exo skel method
 * Features bonus steps for imported MMD models
 
 ***
 ## Animation Guide
-### None
+### "Mesh Visibility Edit Tutorial - Wi-Fi Safe" by BeyondSmash
+* https://gamebanana.com/tuts/15686
+* Video tutorial for creating visibility animations
+* Covers how to convert different poses to visiblity meshes
+
 
 ***
