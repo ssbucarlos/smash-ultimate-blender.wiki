@@ -19,5 +19,9 @@ This will be a page containing tutorials for usage of this plugin. Let me know i
 * Video tutorial for creating visibility animations
 * Covers how to convert different poses to visiblity meshes
 
+### "Moving Eyes Tutorial (eye movement)" by Cattail
+* https://gamebanana.com/tuts/15323
+* Text tutorial for enabling eye animations for model imports
+* Describes necessary model, texture, and material edits.
 
 ***
