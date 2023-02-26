@@ -37,8 +37,6 @@ Warnings use a yellow hazard icon and indicate something wrong with the model wi
 
 Errors use a red hazard icon and are serious problems with the model that prevent a file from being exported. These issues must be fixed within Blender before exporting can succeed. Examples include having more than 4 weights per vertex or a skeleton with too many bones. If a file generates errors on export but isn't needed, disable that file in the export settings.
 
-## Material Reimporter
-If unable to export a model due to the materials being incompatible with a new version of smush_blender, you can use this panel to re-import materials onto the model from the original .numatb. You would lose any changes u made to the materials however, but at least u will now be able to work with the materials again and export as usual.
 
 ## Magic Exo Skel Maker
 The exo skeleton technique combines a custom skeleton with an existing Smash skeleton using helper bones. For a mostly up to date tutorial, see https://gamebanana.com/tuts/14706
@@ -53,7 +51,9 @@ Clicking "Update Bone Pairing List" will add entries for any new bones added to 
 
 After pairing, click "Make New Combined Skeleton" to create an armature containing the bones from both armatures and the constraints generated from the bone pairing list. For exporting, make sure to pair the meshes to the new combined armature and select the combined armature in the exporting section.
 
-## Animations
+## Animation Importer
+This tab allows for importing .NUANMB animations into Blender. Click an armature or camera in the scene and click "Import .NUANMB" to select a Smash Ultimate animation file and load it into the scene.
+
 * NOTE: Imported Animations only work properly on models also imported with this plugin!
 * In object mode, use the 'Ultimate' > 'Animation Importer' panel to import the `.nuanmb`
 * The Visibility and Material data for the Animation will be stored in the Armature's data properties panel.
@@ -61,4 +61,15 @@ After pairing, click "Make New Combined Skeleton" to create an armature containi
 * You can remove or refresh the visibility drivers on the meshes with this context menu
 * ![image](https://user-images.githubusercontent.com/77519735/192162978-33393058-ff72-4e9b-ae9a-93be90a8afa8.png)
 * After you are finished with your edits you can export to a `.nuanmb` via the 'Animation Exporter' panel. 
+
+## Animation Exporter
+Similar to importing, select an armature or camera with animation data and click "Export .NUANMB" to convert the animation to Smash Ultimate's animation format and save as a .NUANMB file.
+
+## Material Reimporter
+If unable to export a model due to the materials being incompatible with a new version of smush_blender, you can use this panel to re-import materials onto the model from the original .numatb. You would lose any changes u made to the materials however, but at least u will now be able to work with the materials again and export as usual.
+
+## Attribute Renamer
+Select one or more meshes in the scene and click "Rename Mesh Attributes". This renames the first UV map to "map1" and the first vertex color attribute to "colorSet1". This resolves most errors about incorrect attribute names that prevent exporting models from Blender.
+
+## Misc
 
