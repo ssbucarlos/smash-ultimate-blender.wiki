@@ -79,15 +79,16 @@ def main():
     arma = bpy.context.object
     mesh_children = [c for c in arma.children if c.type == 'MESH']
     
-    used_group_indices = set()
+    
+    used_group_names = set()
+    
     for mesh in mesh_children:
+        used_group_indices = set()
         for vertex in mesh.data.vertices:
             for group in vertex.groups:
                 used_group_indices |= {group.group}
-                
-    used_group_names = set()
-    for index in used_group_indices:
-        used_group_names |= {mesh.vertex_groups[index].name}
+        for index in used_group_indices:
+            used_group_names |= {mesh.vertex_groups[index].name}
     
     all_bone_names = {bone.name for bone in arma.data.bones}
     unweighted_bone_names = all_bone_names - used_group_names
