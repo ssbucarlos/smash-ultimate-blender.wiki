@@ -60,3 +60,47 @@ def main():
 main()
 ```
 ***
+
+# Useless Bone Remover Script
+```
+'''
+WARNING:
+    Do not run on the Smash Skeleton!
+    Certain Vanilla bones may be useless for animation but they are still used in smash!
+    So, run this BEFORE you combine or merge the custom skeleton with the vanilla smash skeleton.
+USAGE:
+    1. Enter Edit Mode on the Armature
+    2. Run Script
+'''
+
+import bpy
+
+def main():
+    arma = bpy.context.object
+    mesh_children = [c for c in arma.children if c.type == 'MESH']
+    
+    used_group_indices = set()
+    for mesh in mesh_children:
+        for vertex in mesh.data.vertices:
+            for group in vertex.groups:
+                used_group_indices |= {group.group}
+                
+    used_group_names = set()
+    for index in used_group_indices:
+        used_group_names |= {mesh.vertex_groups[index].name}
+    
+    all_bone_names = {bone.name for bone in arma.data.bones}
+    unweighted_bone_names = all_bone_names - used_group_names
+    unweighted_bones = [bone for bone in arma.data.edit_bones if bone.name in unweighted_bone_names]
+    
+    useless_bones = set()
+    for unweighted_bone in unweighted_bones:
+        if all(child_bone.name in unweighted_bone_names for child_bone in unweighted_bone.children_recursive):
+            useless_bones |= {unweighted_bone}
+    
+    for useless_bone in useless_bones:
+        arma.data.edit_bones.remove(useless_bone)
+    
+if __name__ == '__main__':
+    main()
+```
