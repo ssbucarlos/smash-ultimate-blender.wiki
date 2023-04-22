@@ -3,6 +3,9 @@ Welcome to the Smash Ultimate Blender wiki! This page gives a brief overview of 
 ## Model Importer
 ### Importing Models
 Make sure the "Ultimate" tab is open in the viewport. Under the "Model Importer" section click "Browse for the model folder" and select the folder containing the model files like model.numshb, model.nusktb, and model.numdlb. The UI should now show the selected files. Click "Import Model" to load the files into the viewport.
+### Imported Materials
+1. Please convert the ultimate textures ( `.nutexb` ) to `.png` before importing. (https://github.com/ScanMountGoat/ultimate_tex)
+2. The imported materials should be edited from the `Ultimate Material Data` panel, more info on the page:
 
 ## Model Exporter
 Click "Armature" and select an armature to export. The exporter will try and generate the model files from this armature and any meshes parented to it. Any objects not parented to the armature will be ignored.
@@ -37,6 +40,10 @@ Warnings use a yellow hazard icon and indicate something wrong with the model wi
 
 Errors use a red hazard icon and are serious problems with the model that prevent a file from being exported. These issues must be fixed within Blender before exporting can succeed. Examples include having more than 4 weights per vertex or a skeleton with too many bones. If a file generates errors on export but isn't needed, disable that file in the export settings.
 
+### Exporting Custom Material
+1. Fundamentally, materials are engine-dependent and as such blender materials cannot be exported "as-is".
+2. The blender material can be converted before export, more info is available at:
+3. If the material is not converted before export, a default material will get assigned and the materials can be edited in [ssbh_editor](https://github.com/ScanMountGoat/ssbh_editor)
 
 ## Magic Exo Skel Maker
 The exo skeleton technique combines a custom skeleton with an existing Smash skeleton using helper bones. For a mostly up to date tutorial, see https://gamebanana.com/tuts/14706
