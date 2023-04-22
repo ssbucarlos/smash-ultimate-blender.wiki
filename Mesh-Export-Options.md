@@ -17,7 +17,7 @@
 * This optimization only works if all vertices of the mesh belong to the same bone.
 * This cuts file sizes down significantly.
 * This improves framerate, as its cheaper to deform the whole mesh at once rather than going vertex-by-vertex calculating it's deform on each vertex.
-* Vanilla smash uses this significantly on fighters for weapon meshes or for expression meshes.
+* Vanilla smash uses this very frequently on fighters for weapon meshes or for expression meshes.
 ## Possible downsides
 * May create slight shading issues. So if you notice seams on your expression meshes, don't enable this.
 
