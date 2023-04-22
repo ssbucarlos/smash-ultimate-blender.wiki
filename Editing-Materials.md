@@ -34,7 +34,7 @@
 
 ### NOR / PRM Textures (PBR Textures)
 * Conversion will apply the default NOR and PRM textures.
-* This is because smash NOR and PRM are formatted in a very specific way, please read the [NOR](https://scanmountgoat.github.io/Smush-Material-Research/textures/nor/)and [PRM](https://scanmountgoat.github.io/Smush-Material-Research/textures/prm/) pages for more info on how to convert your existing Normal Maps and PBR maps into a smash NOR or PRM texture.
+* This is because smash NOR and PRM are formatted in a very specific way, please read the [NOR](https://scanmountgoat.github.io/Smush-Material-Research/textures/nor/) and [PRM](https://scanmountgoat.github.io/Smush-Material-Research/textures/prm/) pages for more info on how to convert your existing Normal Maps and PBR maps into a smash NOR or PRM texture.
 ## Compatible Blender Material Types
 * If using nodes, the nodes must be directly linked to the material output to get detected!
 1. No Nodes
