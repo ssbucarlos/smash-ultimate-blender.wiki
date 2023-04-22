@@ -31,6 +31,10 @@
 * The original mesh transparency behavior will be ignored. An opaque material will be created.
 * However, 2 layer texture blending will still be preserved.
 * Smash handles mesh transparency very differently than Blender, and as such mesh transparency behavior is best edited in [ssbh_editor](https://github.com/ScanMountGoat/ssbh_editor), as ssbh_editor offers real-time preview of the transparency behavior.
+
+### NOR / PRM Textures (PBR Textures)
+* Conversion will apply the default NOR and PRM textures.
+* This is because smash NOR and PRM are formatted in a very specific way, please read the [NOR](https://scanmountgoat.github.io/Smush-Material-Research/textures/nor/)and [PRM](https://scanmountgoat.github.io/Smush-Material-Research/textures/prm/) pages for more info on how to convert your existing Normal Maps and PBR maps into a smash NOR or PRM texture.
 ## Compatible Blender Material Types
 * If using nodes, the nodes must be directly linked to the material output to get detected!
 1. No Nodes
