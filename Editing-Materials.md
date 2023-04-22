@@ -11,8 +11,7 @@
 * ![image](https://user-images.githubusercontent.com/77519735/233785818-10e0a3e4-bdf4-4bfe-b2ff-fec200149039.png)
 
 # Special Operators
-* The special operators can be found in this menu 
-* ![image](https://user-images.githubusercontent.com/77519735/233787349-20d9cca4-6688-4a71-97a3-6b768b8b2f96.png)
+![image](https://user-images.githubusercontent.com/77519735/233787349-20d9cca4-6688-4a71-97a3-6b768b8b2f96.png)
 ## Change Render Pass
 * TODO
 ## Create New Material From Shader Label
