@@ -4,8 +4,8 @@ Welcome to the Smash Ultimate Blender wiki! This page gives a brief overview of 
 ### Importing Models
 Make sure the "Ultimate" tab is open in the viewport. Under the "Model Importer" section click "Browse for the model folder" and select the folder containing the model files like model.numshb, model.nusktb, and model.numdlb. The UI should now show the selected files. Click "Import Model" to load the files into the viewport.
 ### Imported Materials
-1. Please convert the ultimate textures ( `.nutexb` ) to `.png` before importing. (https://github.com/ScanMountGoat/ultimate_tex)
-2. The imported materials should be edited from the `Ultimate Material Data` panel, more info on the page:
+1. Please convert the ultimate textures ( `.nutexb` ) to `.png` before importing. [ultimate_tex](https://github.com/ScanMountGoat/ultimate_tex)
+2. The imported materials should be edited from the `Ultimate Material Data` panel, more info on the page: [Editing Materials](https://github.com/ssbucarlos/smash-ultimate-blender/wiki/Editing-Materials)
 
 ## Model Exporter
 Click "Armature" and select an armature to export. The exporter will try and generate the model files from this armature and any meshes parented to it. Any objects not parented to the armature will be ignored.
@@ -42,7 +42,7 @@ Errors use a red hazard icon and are serious problems with the model that preven
 
 ### Exporting Custom Material
 1. Fundamentally, materials are engine-dependent and as such blender materials cannot be exported "as-is".
-2. The blender material can be converted before export, more info is available at:
+2. The blender material can be converted before export, more info is available at: [Editing Materials](https://github.com/ssbucarlos/smash-ultimate-blender/wiki/Editing-Materials)
 3. If the material is not converted before export, a default material will get assigned and the materials can be edited in [ssbh_editor](https://github.com/ScanMountGoat/ssbh_editor)
 
 ## Magic Exo Skel Maker
