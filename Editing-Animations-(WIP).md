@@ -3,7 +3,7 @@
 
 # (Some) Blender Basics
 ## Viewing Keyframes
-* The Dope Sheet is where you can view the Keyframes
+* The Dope Sheet is where you can view / edit / remove the Keyframes
 * ![image](https://user-images.githubusercontent.com/77519735/234931789-f3907605-6e1f-4375-bb4a-b68e06a50600.png)
 
 ## Inserting Keyframes
@@ -27,8 +27,30 @@
 ***
 
 * Keyframe now Inserted. (Yellow Box)
-![image](https://user-images.githubusercontent.com/77519735/234932658-5dadb7e6-bff9-4999-b360-7c24b4fcc955.png)
+* ![image](https://user-images.githubusercontent.com/77519735/234932658-5dadb7e6-bff9-4999-b360-7c24b4fcc955.png)
 
 ## Editing and Removing Keyframes
 
+* Recommended to enable "Show Sliders" and "Show Curve Extremes"
+* ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/90df165b-5321-4b84-b9da-39d15a1eaf6a)
+
+* Double-click a channel name to select all keyframes in channel
+* ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/76e804fa-3ea8-4958-9ff2-6ee00594362a)
+
+* `X` to delete channels or keyframes
+
 # Visibility Data
+
+## Searching thru entries
+* ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/8eb7fdf4-e996-4e00-8901-d96ebee21b42)
+
+## Adding & Removing Entries
+* ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/b02ac1df-d8e0-4ef9-a8f1-7a9caaefdc4e)
+
+## Re-Ordering Entries
+* ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/a3ec74b9-7dca-41d1-ba11-5aff62884258)
+* Sometimes, the order of Vis Track entries actually matters in-game.
+
+## Specials
+* ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/adae649c-5876-4d9b-997f-e1488e4fe991)
+* ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/09d1f959-c834-47cb-a356-f1b610da633d)
