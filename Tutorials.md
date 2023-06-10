@@ -24,4 +24,7 @@ This will be a page containing tutorials for usage of this plugin. Let me know i
 * Text tutorial for enabling eye animations for model imports
 * Describes necessary model, texture, and material edits.
 
+### "Simple Animation" by SushiiZ
+* https://www.youtube.com/watch?v=V17LZq4jTuQ
+* Showcases creating a custom animation and getting it into smash
 ***
