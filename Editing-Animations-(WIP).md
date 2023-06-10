@@ -58,3 +58,10 @@
 * ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/adae649c-5876-4d9b-997f-e1488e4fe991)
 * ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/09d1f959-c834-47cb-a356-f1b610da633d)
 
+## Material Data
+### Basic Info
+#### Data Layout
+* If you're not already familiar with ultimate materials and their parameters, please visit [Material Parameters](https://github.com/ScanMountGoat/Smush-Material-Research/blob/master/Material%20Parameters.md#custom-vectors)
+
+
+#### Searching thru entries
