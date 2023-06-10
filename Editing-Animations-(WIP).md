@@ -41,20 +41,20 @@
 
 # The Panel
 * ![image](https://user-images.githubusercontent.com/77519735/234921892-00dc20f7-c37b-4cb0-8c91-d9e2c6205475.png)
-# Visibility Data
+## Visibility Data
 
-## Basic Info
-### Searching thru entries
+### Basic Info
+#### Searching thru entries
 * ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/8eb7fdf4-e996-4e00-8901-d96ebee21b42)
 
-### Adding & Removing Entries
+#### Adding & Removing Entries
 * ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/b02ac1df-d8e0-4ef9-a8f1-7a9caaefdc4e)
 
-### Re-Ordering Entries
+#### Re-Ordering Entries
 * ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/a3ec74b9-7dca-41d1-ba11-5aff62884258)
 * Sometimes, the order of Vis Track entries actually matters in-game.
 
-### Specials
+#### Specials
 * ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/adae649c-5876-4d9b-997f-e1488e4fe991)
 * ![image](https://github.com/ssbucarlos/smash-ultimate-blender/assets/77519735/09d1f959-c834-47cb-a356-f1b610da633d)
 
