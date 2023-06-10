@@ -1,7 +1,7 @@
 # Please Note
 * Animation is complicated.
 * General animation tutorials are available online
-* Smash-specific tutorials demonstrating importing an animation are available on the "Tutorials" page of this wiki.
+* Smash-specific tutorials demonstrating importing an animation are available on the "[Tutorials](https://github.com/ssbucarlos/smash-ultimate-blender/wiki/Tutorials)" page of this wiki.
 
 # (Some) Blender Basics
 ## Viewing Keyframes
