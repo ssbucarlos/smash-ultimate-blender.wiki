@@ -68,4 +68,4 @@
 * If you're not already familiar with ultimate materials and their parameters, please visit [Material Parameters](https://github.com/ScanMountGoat/Smush-Material-Research/blob/master/Material%20Parameters.md#custom-vectors)
 
 
-#### Searching thru entries
+#### Searching Entries
