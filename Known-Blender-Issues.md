@@ -23,6 +23,6 @@
 # .NUMATB Import Issue
 * Sometimes materials edited externally result in this error on import.
 ![image](https://user-images.githubusercontent.com/77519735/157769218-7883fdcf-1781-47af-8a6a-144107cfb563.png)
-* To fix, take this version 12.0 of ssbh_lib_json.exe and edit the `"max_anisotropy": 0` entries to `"max_anisotropy": 1`
-[ssbh_lib_json.zip](https://github.com/ssbucarlos/smash-ultimate-blender/files/8227680/ssbh_lib_json.zip)
-
+* To fix, take this version 12.0 of ssbh_lib_json.exe, and edit the .numatb's `"max_anisotropy": 0` entries to `"max_anisotropy": 1`
+* [ssbh_lib_json_version_12_0.zip](https://github.com/ssbucarlos/smash-ultimate-blender/files/8227680/ssbh_lib_json.zip)
+* Usage instructions for ssbh_lib_json [here](https://github.com/ultimate-research/ssbh_lib/tree/master/ssbh_lib_json#ssbh_lib_json)
